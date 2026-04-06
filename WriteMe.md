@@ -9,4 +9,6 @@ Suhayb Zuuma
   - Become a software engineer
   - Build real-world projects
   - Improve problem-solving skills
+  - Learn backend development
+  - contribute to open source
     
